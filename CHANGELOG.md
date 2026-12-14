@@ -1,1 +1,2 @@
 - T-01: Added change password feature
+- T-02: Added recover password feature
