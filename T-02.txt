@@ -1,0 +1,4 @@
+Card: T-02
+User Story: As an Employee, I want to recover my password, so that I don't lose access.
+Acceptance Criteria:
+- OTP/email verification is sent
